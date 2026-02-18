@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "expansion_strategy_manager": {
+      "agent_id": "69954ec998f6141c6e4687fb",
+      "type": "manager"
+    },
+    "company_research_agent": {
+      "agent_id": "69954eac772243aa359a71fd",
+      "type": "sub-agent"
+    },
+    "contact_identification_agent": {
+      "agent_id": "69954eadb56596be10f46bb2",
+      "type": "sub-agent"
+    },
+    "outreach_drafting_agent": {
+      "agent_id": "69954eadbea05cee13162cc0",
+      "type": "sub-agent"
+    },
+    "email_delivery_agent": {
+      "agent_id": "69954ee03a97c84ab256919e",
+      "type": "independent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "69954e7f7049059138dd6015",
+    "rag_name": "clientexpansiondocsnsk1"
+  }
+}

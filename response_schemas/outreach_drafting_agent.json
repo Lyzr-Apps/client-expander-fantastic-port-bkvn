@@ -1,0 +1,32 @@
+{
+  "agent_name": "Outreach Drafting Agent",
+  "agent_id": "69954eadbea05cee13162cc0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "OutreachDraftingResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "subject_line": {"type": "string"},
+          "email_body": {"type": "string"},
+          "key_talking_points": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "personalization_elements": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "call_to_action": {"type": "string"}
+        },
+        "required": ["subject_line", "email_body", "key_talking_points", "personalization_elements", "call_to_action"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "agent_name": "Company Research Agent",
+  "agent_id": "69954eac772243aa359a71fd",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CompanyResearchResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_summary": {"type": "string"},
+          "industry": {"type": "string"},
+          "headquarters": {"type": "string"},
+          "employee_count": {"type": "string"},
+          "recent_news": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "headline": {"type": "string"},
+                "summary": {"type": "string"},
+                "relevance": {"type": "string"}
+              },
+              "required": ["headline", "summary", "relevance"],
+              "additionalProperties": false
+            }
+          },
+          "strategic_initiatives": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "initiative": {"type": "string"},
+                "description": {"type": "string"},
+                "relevance_to_service": {"type": "string"}
+              },
+              "required": ["initiative", "description", "relevance_to_service"],
+              "additionalProperties": false
+            }
+          },
+          "org_structure_insights": {"type": "string"},
+          "key_departments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "department": {"type": "string"},
+                "relevance": {"type": "string"}
+              },
+              "required": ["department", "relevance"],
+              "additionalProperties": false
+            }
+          },
+          "technology_stack": {"type": "string"},
+          "market_position": {"type": "string"}
+        },
+        "required": ["company_summary", "industry", "headquarters", "employee_count", "recent_news", "strategic_initiatives", "org_structure_insights", "key_departments", "technology_stack", "market_position"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

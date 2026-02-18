@@ -1,0 +1,128 @@
+{
+  "agent_name": "Expansion Strategy Manager",
+  "agent_id": "69954ec998f6141c6e4687fb",
+  "description": "Coordinates company research, contact identification, and outreach generation. Routes client context to sub-agents and aggregates company overview, ranked contacts with reasoning, and draft email into a unified output.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "company_overview": {
+      "company_summary": "string",
+      "industry": "string",
+      "headquarters": "string",
+      "employee_count": "string",
+      "recent_news": [
+        {
+          "headline": "string",
+          "summary": "string",
+          "relevance": "string"
+        }
+      ],
+      "strategic_initiatives": [
+        {
+          "initiative": "string",
+          "description": "string",
+          "relevance_to_service": "string"
+        }
+      ],
+      "org_structure_insights": "string",
+      "key_departments": [
+        {
+          "department": "string",
+          "relevance": "string"
+        }
+      ],
+      "technology_stack": "string",
+      "market_position": "string"
+    },
+    "contact_recommendations": {
+      "contacts": [
+        {
+          "name": "string",
+          "title": "string",
+          "department": "string",
+          "relevance_score": "number",
+          "reasoning_summary": "string",
+          "decision_authority": "string",
+          "departmental_relevance": "string",
+          "budget_control": "string",
+          "organizational_influence": "string",
+          "relationship_strength": "string",
+          "approach_strategy": "string"
+        }
+      ],
+      "analysis_summary": "string"
+    },
+    "outreach_draft": {
+      "subject_line": "string",
+      "email_body": "string",
+      "key_talking_points": [
+        "string"
+      ],
+      "personalization_elements": [
+        "string"
+      ],
+      "call_to_action": "string"
+    }
+  },
+  "example_response": {
+    "company_overview": {
+      "company_summary": "sample string",
+      "industry": "sample string",
+      "headquarters": "sample string",
+      "employee_count": "sample string",
+      "recent_news": [
+        {
+          "headline": "sample string",
+          "summary": "sample string",
+          "relevance": "sample string"
+        }
+      ],
+      "strategic_initiatives": [
+        {
+          "initiative": "sample string",
+          "description": "sample string",
+          "relevance_to_service": "sample string"
+        }
+      ],
+      "org_structure_insights": "sample string",
+      "key_departments": [
+        {
+          "department": "sample string",
+          "relevance": "sample string"
+        }
+      ],
+      "technology_stack": "sample string",
+      "market_position": "sample string"
+    },
+    "contact_recommendations": {
+      "contacts": [
+        {
+          "name": "sample string",
+          "title": "sample string",
+          "department": "sample string",
+          "relevance_score": 0,
+          "reasoning_summary": "sample string",
+          "decision_authority": "sample string",
+          "departmental_relevance": "sample string",
+          "budget_control": "sample string",
+          "organizational_influence": "sample string",
+          "relationship_strength": "sample string",
+          "approach_strategy": "sample string"
+        }
+      ],
+      "analysis_summary": "sample string"
+    },
+    "outreach_draft": {
+      "subject_line": "sample string",
+      "email_body": "sample string",
+      "key_talking_points": [
+        "sample string"
+      ],
+      "personalization_elements": [
+        "sample string"
+      ],
+      "call_to_action": "sample string"
+    }
+  }
+}

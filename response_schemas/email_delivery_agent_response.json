@@ -1,0 +1,20 @@
+{
+  "agent_name": "Email Delivery Agent",
+  "agent_id": "69954ee03a97c84ab256919e",
+  "description": "Sends the user-approved outreach email to the selected contact via Gmail. Handles recipient address, subject line, and final email body as approved by the user.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "status": "string",
+    "message": "string",
+    "recipient": "string",
+    "subject": "string"
+  },
+  "example_response": {
+    "status": "sample string",
+    "message": "sample string",
+    "recipient": "sample string",
+    "subject": "sample string"
+  }
+}

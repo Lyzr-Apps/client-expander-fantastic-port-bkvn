@@ -1,0 +1,120 @@
+{
+  "agent_name": "Expansion Strategy Manager",
+  "agent_id": "69954ec998f6141c6e4687fb",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ExpansionStrategyResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "company_overview": {
+            "type": "object",
+            "properties": {
+              "company_summary": {"type": "string"},
+              "industry": {"type": "string"},
+              "headquarters": {"type": "string"},
+              "employee_count": {"type": "string"},
+              "recent_news": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "headline": {"type": "string"},
+                    "summary": {"type": "string"},
+                    "relevance": {"type": "string"}
+                  },
+                  "required": ["headline", "summary", "relevance"],
+                  "additionalProperties": false
+                }
+              },
+              "strategic_initiatives": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "initiative": {"type": "string"},
+                    "description": {"type": "string"},
+                    "relevance_to_service": {"type": "string"}
+                  },
+                  "required": ["initiative", "description", "relevance_to_service"],
+                  "additionalProperties": false
+                }
+              },
+              "org_structure_insights": {"type": "string"},
+              "key_departments": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "department": {"type": "string"},
+                    "relevance": {"type": "string"}
+                  },
+                  "required": ["department", "relevance"],
+                  "additionalProperties": false
+                }
+              },
+              "technology_stack": {"type": "string"},
+              "market_position": {"type": "string"}
+            },
+            "required": ["company_summary", "industry", "headquarters", "employee_count", "recent_news", "strategic_initiatives", "org_structure_insights", "key_departments", "technology_stack", "market_position"],
+            "additionalProperties": false
+          },
+          "contact_recommendations": {
+            "type": "object",
+            "properties": {
+              "contacts": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "name": {"type": "string"},
+                    "title": {"type": "string"},
+                    "department": {"type": "string"},
+                    "relevance_score": {"type": "number"},
+                    "reasoning_summary": {"type": "string"},
+                    "decision_authority": {"type": "string"},
+                    "departmental_relevance": {"type": "string"},
+                    "budget_control": {"type": "string"},
+                    "organizational_influence": {"type": "string"},
+                    "relationship_strength": {"type": "string"},
+                    "approach_strategy": {"type": "string"}
+                  },
+                  "required": ["name", "title", "department", "relevance_score", "reasoning_summary", "decision_authority", "departmental_relevance", "budget_control", "organizational_influence", "relationship_strength", "approach_strategy"],
+                  "additionalProperties": false
+                }
+              },
+              "analysis_summary": {"type": "string"}
+            },
+            "required": ["contacts", "analysis_summary"],
+            "additionalProperties": false
+          },
+          "outreach_draft": {
+            "type": "object",
+            "properties": {
+              "subject_line": {"type": "string"},
+              "email_body": {"type": "string"},
+              "key_talking_points": {
+                "type": "array",
+                "items": {"type": "string"}
+              },
+              "personalization_elements": {
+                "type": "array",
+                "items": {"type": "string"}
+              },
+              "call_to_action": {"type": "string"}
+            },
+            "required": ["subject_line", "email_body", "key_talking_points", "personalization_elements", "call_to_action"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["company_overview", "contact_recommendations", "outreach_draft"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

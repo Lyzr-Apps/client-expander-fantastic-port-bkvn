@@ -1,0 +1,19 @@
+{
+  "nodes": [
+    {"id": "input_node", "type": "Input", "label": "Client Details Input", "nodeCategory": "input"},
+    {"id": "manager_agent", "type": "Agent", "label": "Expansion Strategy Manager", "nodeCategory": "agent", "agent_id": "69954ec998f6141c6e4687fb"},
+    {"id": "research_agent", "type": "Agent", "label": "Company Research Agent", "nodeCategory": "agent", "agent_id": "69954eac772243aa359a71fd"},
+    {"id": "contact_agent", "type": "Agent", "label": "Contact Identification Agent", "nodeCategory": "agent", "agent_id": "69954eadb56596be10f46bb2"},
+    {"id": "outreach_agent", "type": "Agent", "label": "Outreach Drafting Agent", "nodeCategory": "agent", "agent_id": "69954eadbea05cee13162cc0"},
+    {"id": "email_agent", "type": "Agent", "label": "Email Delivery Agent", "nodeCategory": "agent", "agent_id": "69954ee03a97c84ab256919e"},
+    {"id": "output_node", "type": "Output", "label": "Final Output", "nodeCategory": "end"}
+  ],
+  "edges": [
+    {"source": "input_node", "target": "manager_agent"},
+    {"source": "manager_agent", "target": "research_agent"},
+    {"source": "manager_agent", "target": "contact_agent"},
+    {"source": "manager_agent", "target": "outreach_agent"},
+    {"source": "manager_agent", "target": "email_agent"},
+    {"source": "email_agent", "target": "output_node"}
+  ]
+}

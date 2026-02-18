@@ -1,0 +1,43 @@
+{
+  "agent_name": "Contact Identification Agent",
+  "agent_id": "69954eadb56596be10f46bb2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "ContactIdentificationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "contacts": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": {"type": "string"},
+                "title": {"type": "string"},
+                "department": {"type": "string"},
+                "relevance_score": {"type": "number"},
+                "reasoning_summary": {"type": "string"},
+                "decision_authority": {"type": "string"},
+                "departmental_relevance": {"type": "string"},
+                "budget_control": {"type": "string"},
+                "organizational_influence": {"type": "string"},
+                "relationship_strength": {"type": "string"},
+                "approach_strategy": {"type": "string"}
+              },
+              "required": ["name", "title", "department", "relevance_score", "reasoning_summary", "decision_authority", "departmental_relevance", "budget_control", "organizational_influence", "relationship_strength", "approach_strategy"],
+              "additionalProperties": false
+            }
+          },
+          "analysis_summary": {"type": "string"}
+        },
+        "required": ["contacts", "analysis_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
